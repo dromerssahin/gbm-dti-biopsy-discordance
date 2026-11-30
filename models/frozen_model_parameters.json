@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "models": {
+    "frozen_12m_M0": "parameters/frozen_12m_M0.json",
+    "frozen_12m_M1": "parameters/frozen_12m_M1.json",
+    "frozen_12m_M1_ED": "parameters/frozen_12m_M1_ED.json",
+    "frozen_12m_M1_TC": "parameters/frozen_12m_M1_TC.json",
+    "frozen_12m_M2": "parameters/frozen_12m_M2.json",
+    "frozen_12m_M2_ED": "parameters/frozen_12m_M2_ED.json",
+    "frozen_12m_M2_TC": "parameters/frozen_12m_M2_TC.json",
+    "frozen_12m_M3": "parameters/frozen_12m_M3.json",
+    "frozen_12m_M3_clean_ridge": "parameters/frozen_12m_M3_clean_ridge.json",
+    "frozen_12m_M3_clean_xgb": "parameters/frozen_12m_M3_clean_xgb.json",
+    "frozen_12m_M4": "parameters/frozen_12m_M4.json",
+    "frozen_12m_M4_clean": "parameters/frozen_12m_M4_clean.json",
+    "frozen_os_M0": "parameters/frozen_os_M0.json",
+    "frozen_os_M1": "parameters/frozen_os_M1.json",
+    "frozen_os_M1_ED": "parameters/frozen_os_M1_ED.json",
+    "frozen_os_M1_TC": "parameters/frozen_os_M1_TC.json",
+    "frozen_os_M2": "parameters/frozen_os_M2.json",
+    "frozen_os_M2_ED": "parameters/frozen_os_M2_ED.json",
+    "frozen_os_M2_TC": "parameters/frozen_os_M2_TC.json",
+    "frozen_os_M3": "parameters/frozen_os_M3.json",
+    "frozen_os_M3_clean_ridge": "parameters/frozen_os_M3_clean_ridge.json",
+    "frozen_os_M4": "parameters/frozen_os_M4.json",
+    "frozen_os_M4_clean": "parameters/frozen_os_M4_clean.json"
+  }
+}

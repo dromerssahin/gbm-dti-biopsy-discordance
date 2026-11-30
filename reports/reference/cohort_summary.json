@@ -1,0 +1,33 @@
+{
+  "UPenn-GBM": {
+    "initial_rows": 671,
+    "n_baseline_only": 611,
+    "excluded_idh_nos_nec_or_na": 96,
+    "excluded_idh_mutated": 16,
+    "n_idh_wildtype_gbm": 499,
+    "excluded_missing_or_ambiguous_os_or_vital": 3,
+    "n_valid_os_vital": 496,
+    "censored_before_365d": 2,
+    "n_eligible_12m": 494,
+    "mortality_12m_events": 206,
+    "mortality_12m_rate_pct": 41.7,
+    "median_os_days": 415.0
+  },
+  "UCSF-PDGM": {
+    "initial_rows": 501,
+    "followup_scan_rows_excluded": 6,
+    "n_baseline_only": 495,
+    "excluded_grade_2_3": 99,
+    "excluded_idh_mutated": 103,
+    "excluded_idh_nos_nec_or_na": 0,
+    "excluded_not_gbm_or_idh_discordant": 127,
+    "n_idh_wildtype_gbm": 368,
+    "excluded_missing_or_ambiguous_os_or_vital": 1,
+    "n_valid_os_vital": 367,
+    "censored_before_365d": 74,
+    "n_eligible_12m": 293,
+    "mortality_12m_events": 114,
+    "mortality_12m_rate_pct": 38.91,
+    "median_os_days": 358.0
+  }
+}

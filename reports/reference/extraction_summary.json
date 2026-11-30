@@ -1,0 +1,56 @@
+{
+  "UPenn": {
+    "n_clinical_input": 496,
+    "n_extracted": 430,
+    "n_excluded": 66,
+    "resampled_cases_count": 0,
+    "tr_vs_eig_median_rel_error": 0.0,
+    "wall_clock_sec": 94.46,
+    "wall_clock_min": 1.57,
+    "shell_occupancy": {
+      "S1": {
+        "pct_ge_50_voxels": 100.0,
+        "median_valid_voxels": 14023.5
+      },
+      "S2": {
+        "pct_ge_50_voxels": 99.07,
+        "median_valid_voxels": 12141.0
+      },
+      "S3": {
+        "pct_ge_50_voxels": 96.28,
+        "median_valid_voxels": 7015.0
+      },
+      "S4": {
+        "pct_ge_50_voxels": 87.67,
+        "median_valid_voxels": 6162.5
+      }
+    }
+  },
+  "UCSF": {
+    "n_clinical_input": 367,
+    "n_extracted": 355,
+    "n_excluded": 12,
+    "resampled_cases_count": 0,
+    "tr_vs_eig_median_rel_error": 1.5e-05,
+    "wall_clock_sec": 6072.65,
+    "wall_clock_min": 101.21,
+    "shell_occupancy": {
+      "S1": {
+        "pct_ge_50_voxels": 100.0,
+        "median_valid_voxels": 16985.0
+      },
+      "S2": {
+        "pct_ge_50_voxels": 98.87,
+        "median_valid_voxels": 13897.0
+      },
+      "S3": {
+        "pct_ge_50_voxels": 95.21,
+        "median_valid_voxels": 8764.0
+      },
+      "S4": {
+        "pct_ge_50_voxels": 87.61,
+        "median_valid_voxels": 7260.0
+      }
+    }
+  }
+}

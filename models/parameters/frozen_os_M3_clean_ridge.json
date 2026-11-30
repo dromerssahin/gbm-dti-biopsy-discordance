@@ -1,0 +1,315 @@
+{
+  "type": "Pipeline",
+  "steps": [
+    {
+      "name": "prep",
+      "type": "TierFeaturePreprocessor",
+      "hyperparameters": {
+        "disc_cols": [
+          "FLAIR_MD_rho_theilsen_slope",
+          "FLAIR_MD_nmi_theilsen_slope",
+          "FLAIR_FA_rho_theilsen_slope",
+          "FLAIR_FA_nmi_theilsen_slope",
+          "T2_MD_rho_theilsen_slope",
+          "T2_MD_nmi_theilsen_slope",
+          "T2_FA_rho_theilsen_slope",
+          "T2_FA_nmi_theilsen_slope"
+        ],
+        "k_pre": 200,
+        "m0_cols": [
+          "age",
+          "sex_male",
+          "eor_gtr",
+          "NCR_vol_mm3",
+          "ED_vol_mm3",
+          "ET_vol_mm3",
+          "TC_vol_mm3",
+          "ED_to_ET_ratio",
+          "ED_to_TC_ratio"
+        ],
+        "max_corr": 0.9,
+        "rad_cols": [],
+        "task": "survival"
+      },
+      "fitted": {
+        "selected_feature_names_": [
+          "age",
+          "sex_male",
+          "eor_gtr",
+          "NCR_vol_mm3",
+          "ED_vol_mm3",
+          "ET_vol_mm3",
+          "TC_vol_mm3",
+          "ED_to_ET_ratio",
+          "ED_to_TC_ratio",
+          "eor_gtr_missing",
+          "FLAIR_MD_rho_theilsen_slope",
+          "FLAIR_MD_nmi_theilsen_slope",
+          "FLAIR_FA_rho_theilsen_slope",
+          "FLAIR_FA_nmi_theilsen_slope",
+          "T2_MD_rho_theilsen_slope",
+          "T2_MD_nmi_theilsen_slope",
+          "T2_FA_rho_theilsen_slope",
+          "T2_FA_nmi_theilsen_slope"
+        ],
+        "m0_state_": {
+          "imp": {
+            "type": "SimpleImputer",
+            "hyperparameters": {
+              "add_indicator": false,
+              "copy": true,
+              "fill_value": null,
+              "keep_empty_features": false,
+              "missing_values": "nan",
+              "strategy": "median"
+            },
+            "fitted": {
+              "statistics_": [
+                63.504999999999995,
+                1.0,
+                1.0,
+                6572.5,
+                42415.0,
+                15454.0,
+                24202.0,
+                2.97521730981161,
+                1.9532237670574881,
+                0.0
+              ],
+              "n_features_in_": 10
+            }
+          },
+          "vt": {
+            "type": "VarianceThreshold",
+            "hyperparameters": {
+              "threshold": 1e-08
+            },
+            "fitted": {
+              "variances_": [
+                127.53886552731205,
+                0.23952947539210384,
+                0.23242833964305035,
+                163965843.21893457,
+                1336128308.5939481,
+                179201006.99297458,
+                533061192.3553272,
+                168.05859519541616,
+                53.43250498399836,
+                0.04223363980530018
+              ],
+              "n_features_in_": 10
+            }
+          },
+          "sc": {
+            "type": "RobustScaler",
+            "hyperparameters": {
+              "copy": true,
+              "quantile_range": [
+                25.0,
+                75.0
+              ],
+              "unit_variance": false,
+              "with_centering": true,
+              "with_scaling": true
+            },
+            "fitted": {
+              "center_": [
+                63.504999999999995,
+                1.0,
+                1.0,
+                6572.5,
+                42415.0,
+                15454.0,
+                24202.0,
+                2.97521730981161,
+                1.9532237670574881,
+                0.0
+              ],
+              "scale_": [
+                15.120000000000005,
+                1.0,
+                1.0,
+                13448.0,
+                50921.75,
+                18674.75,
+                31203.5,
+                4.086827340829583,
+                2.7252531337079677,
+                1.0
+              ],
+              "n_features_in_": 10
+            }
+          },
+          "cols": [
+            "age",
+            "sex_male",
+            "eor_gtr",
+            "NCR_vol_mm3",
+            "ED_vol_mm3",
+            "ET_vol_mm3",
+            "TC_vol_mm3",
+            "ED_to_ET_ratio",
+            "ED_to_TC_ratio"
+          ],
+          "add_eor_missing": true
+        },
+        "rad_state_": {},
+        "disc_state_": {
+          "imp": {
+            "type": "SimpleImputer",
+            "hyperparameters": {
+              "add_indicator": false,
+              "copy": true,
+              "fill_value": null,
+              "keep_empty_features": false,
+              "missing_values": "nan",
+              "strategy": "median"
+            },
+            "fitted": {
+              "statistics_": [
+                -0.0004691076265552522,
+                0.0011139507580560596,
+                0.003927736151533472,
+                0.000688319684506793,
+                0.0006982381065726832,
+                0.0019391383301374699,
+                0.0019026125816120087,
+                0.0010754644279212236
+              ],
+              "n_features_in_": 8
+            }
+          },
+          "vt": {
+            "type": "VarianceThreshold",
+            "hyperparameters": {
+              "threshold": 1e-08
+            },
+            "fitted": {
+              "variances_": [
+                0.0003138539099186857,
+                6.694287640660035e-05,
+                0.00030649819633856145,
+                6.047433036909371e-05,
+                0.00040966728273863237,
+                7.726439426172911e-05,
+                0.0003409007284906029,
+                5.215154706789474e-05
+              ],
+              "n_features_in_": 8
+            }
+          },
+          "sc": {
+            "type": "RobustScaler",
+            "hyperparameters": {
+              "copy": true,
+              "quantile_range": [
+                25.0,
+                75.0
+              ],
+              "unit_variance": false,
+              "with_centering": true,
+              "with_scaling": true
+            },
+            "fitted": {
+              "center_": [
+                -0.0004691076265552522,
+                0.0011139507580560596,
+                0.003927736151533472,
+                0.000688319684506793,
+                0.0006982381065726832,
+                0.0019391383301374699,
+                0.0019026125816120087,
+                0.0010754644279212236
+              ],
+              "scale_": [
+                0.01754587512565635,
+                0.006119298748841065,
+                0.02287803403938014,
+                0.003526202729208815,
+                0.01773792626798067,
+                0.008224531926977256,
+                0.02270944250977868,
+                0.004269962396975071
+              ],
+              "n_features_in_": 8
+            }
+          },
+          "cols": [
+            "FLAIR_MD_rho_theilsen_slope",
+            "FLAIR_MD_nmi_theilsen_slope",
+            "FLAIR_FA_rho_theilsen_slope",
+            "FLAIR_FA_nmi_theilsen_slope",
+            "T2_MD_rho_theilsen_slope",
+            "T2_MD_nmi_theilsen_slope",
+            "T2_FA_rho_theilsen_slope",
+            "T2_FA_nmi_theilsen_slope"
+          ],
+          "add_eor_missing": false
+        }
+      }
+    },
+    {
+      "name": "model",
+      "type": "PenalizedCoxEstimator",
+      "hyperparameters": {
+        "random_state": 42,
+        "l1_grid": [
+          0.0
+        ],
+        "pen_grid": [
+          0.1,
+          0.5,
+          2.0,
+          10.0
+        ]
+      },
+      "fitted": {
+        "coef_": [
+          0.22207967540343174,
+          -0.028677077215109422,
+          -0.25379594170375896,
+          -0.008455971168631204,
+          -0.11356446791654608,
+          0.12767250063917276,
+          0.06567976372910601,
+          0.0007464420167227324,
+          0.009568099615142007,
+          0.049398290836004874,
+          -0.010634465817797622,
+          0.01170424971862975,
+          0.007663646241664707,
+          0.009656888790577578,
+          -0.01725772765848394,
+          -0.05244151623488657,
+          -0.030505790245567672,
+          0.008799526742831121
+        ],
+        "best_params_": {
+          "penalizer": 0.5,
+          "l1_ratio": 0.0
+        },
+        "center": [
+          -0.0016688199827731302,
+          -0.39767441860465114,
+          -0.3674418604651163,
+          0.3437620187319287,
+          0.1976325965705932,
+          0.13746866883121936,
+          0.16070648007956767,
+          0.7487366812732542,
+          0.738838160908054,
+          0.044186046511627906,
+          -0.041399535104641456,
+          0.2786726430785862,
+          -0.031051624886124885,
+          0.5408298442954583,
+          -0.07278109953634494,
+          0.1537951875302076,
+          0.05545833965408031,
+          0.3259075165771879
+        ],
+        "intercept": -0.11990840892317084
+      }
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "type": "Pipeline",
+  "steps": [
+    {
+      "name": "prep",
+      "type": "TierFeaturePreprocessor",
+      "hyperparameters": {
+        "disc_cols": [],
+        "k_pre": 200,
+        "m0_cols": [
+          "age",
+          "sex_male",
+          "eor_gtr",
+          "NCR_vol_mm3",
+          "ED_vol_mm3",
+          "ET_vol_mm3",
+          "TC_vol_mm3",
+          "ED_to_ET_ratio",
+          "ED_to_TC_ratio"
+        ],
+        "max_corr": 0.9,
+        "rad_cols": [],
+        "task": "survival"
+      },
+      "fitted": {
+        "selected_feature_names_": [
+          "age",
+          "sex_male",
+          "eor_gtr",
+          "NCR_vol_mm3",
+          "ED_vol_mm3",
+          "ET_vol_mm3",
+          "TC_vol_mm3",
+          "ED_to_ET_ratio",
+          "ED_to_TC_ratio",
+          "eor_gtr_missing"
+        ],
+        "m0_state_": {
+          "imp": {
+            "type": "SimpleImputer",
+            "hyperparameters": {
+              "add_indicator": false,
+              "copy": true,
+              "fill_value": null,
+              "keep_empty_features": false,
+              "missing_values": "nan",
+              "strategy": "median"
+            },
+            "fitted": {
+              "statistics_": [
+                63.504999999999995,
+                1.0,
+                1.0,
+                6572.5,
+                42415.0,
+                15454.0,
+                24202.0,
+                2.97521730981161,
+                1.9532237670574881,
+                0.0
+              ],
+              "n_features_in_": 10
+            }
+          },
+          "vt": {
+            "type": "VarianceThreshold",
+            "hyperparameters": {
+              "threshold": 1e-08
+            },
+            "fitted": {
+              "variances_": [
+                127.53886552731205,
+                0.23952947539210384,
+                0.23242833964305035,
+                163965843.21893457,
+                1336128308.5939481,
+                179201006.99297458,
+                533061192.3553272,
+                168.05859519541616,
+                53.43250498399836,
+                0.04223363980530018
+              ],
+              "n_features_in_": 10
+            }
+          },
+          "sc": {
+            "type": "RobustScaler",
+            "hyperparameters": {
+              "copy": true,
+              "quantile_range": [
+                25.0,
+                75.0
+              ],
+              "unit_variance": false,
+              "with_centering": true,
+              "with_scaling": true
+            },
+            "fitted": {
+              "center_": [
+                63.504999999999995,
+                1.0,
+                1.0,
+                6572.5,
+                42415.0,
+                15454.0,
+                24202.0,
+                2.97521730981161,
+                1.9532237670574881,
+                0.0
+              ],
+              "scale_": [
+                15.120000000000005,
+                1.0,
+                1.0,
+                13448.0,
+                50921.75,
+                18674.75,
+                31203.5,
+                4.086827340829583,
+                2.7252531337079677,
+                1.0
+              ],
+              "n_features_in_": 10
+            }
+          },
+          "cols": [
+            "age",
+            "sex_male",
+            "eor_gtr",
+            "NCR_vol_mm3",
+            "ED_vol_mm3",
+            "ET_vol_mm3",
+            "TC_vol_mm3",
+            "ED_to_ET_ratio",
+            "ED_to_TC_ratio"
+          ],
+          "add_eor_missing": true
+        },
+        "rad_state_": {},
+        "disc_state_": {}
+      }
+    },
+    {
+      "name": "model",
+      "type": "PenalizedCoxEstimator",
+      "hyperparameters": {
+        "random_state": 42
+      },
+      "fitted": {
+        "coef_": [
+          0.2981503160380054,
+          -4.1618646952596836e-07,
+          -0.29852293857688744,
+          4.3344138071603585e-08,
+          -0.1566044209745043,
+          0.20772148259703427,
+          3.593350286704054e-07,
+          4.431098075819674e-08,
+          0.008921057085849662,
+          1.781721789255867e-06
+        ],
+        "best_params_": {
+          "penalizer": 0.05,
+          "l1_ratio": 0.5
+        },
+        "center": [
+          -0.0016688199827731302,
+          -0.39767441860465114,
+          -0.3674418604651163,
+          0.3437620187319287,
+          0.1976325965705932,
+          0.13746866883121936,
+          0.16070648007956767,
+          0.7487366812732542,
+          0.738838160908054,
+          0.044186046511627906
+        ],
+        "intercept": -0.11338888955497864
+      }
+    }
+  ]
+}
