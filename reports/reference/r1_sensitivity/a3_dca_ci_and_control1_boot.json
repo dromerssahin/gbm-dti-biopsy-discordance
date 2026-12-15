@@ -1,0 +1,334 @@
+{
+  "dca_bootstrap_1000x": {
+    "Biopsy_Naive_All": {
+      "n_12m": 240,
+      "deaths_12m": 102,
+      "models": {
+        "M0": {
+          "mean_nb": 0.1675,
+          "ci_low": 0.1101,
+          "ci_high": 0.2263
+        },
+        "M1": {
+          "mean_nb": 0.1832,
+          "ci_low": 0.1196,
+          "ci_high": 0.2507
+        },
+        "M2": {
+          "mean_nb": 0.1907,
+          "ci_low": 0.1365,
+          "ci_high": 0.249
+        },
+        "M3": {
+          "mean_nb": 0.1703,
+          "ci_low": 0.1121,
+          "ci_high": 0.2298
+        },
+        "M3_clean_ridge": {
+          "mean_nb": 0.1803,
+          "ci_low": 0.1234,
+          "ci_high": 0.2401
+        },
+        "M4_clean": {
+          "mean_nb": 0.1799,
+          "ci_low": 0.1237,
+          "ci_high": 0.2355
+        },
+        "Treat_All": {
+          "mean_nb": 0.0263,
+          "ci_low": -0.0795,
+          "ci_high": 0.1251
+        }
+      },
+      "contrasts": {
+        "M2_minus_M0": {
+          "delta_nb": 0.0232,
+          "ci_low": -0.0013,
+          "ci_high": 0.0481,
+          "p_boot_two_sided": 0.068
+        },
+        "M2_minus_M1": {
+          "delta_nb": 0.0075,
+          "ci_low": -0.0118,
+          "ci_high": 0.0264,
+          "p_boot_two_sided": 0.426
+        },
+        "M1_minus_M0": {
+          "delta_nb": 0.0157,
+          "ci_low": -0.0103,
+          "ci_high": 0.0416,
+          "p_boot_two_sided": 0.238
+        }
+      }
+    },
+    "Biopsy_Naive_GTR": {
+      "n_12m": 152,
+      "deaths_12m": 51,
+      "models": {
+        "M0": {
+          "mean_nb": 0.0915,
+          "ci_low": 0.0309,
+          "ci_high": 0.1589
+        },
+        "M1": {
+          "mean_nb": 0.0982,
+          "ci_low": 0.0253,
+          "ci_high": 0.1785
+        },
+        "M2": {
+          "mean_nb": 0.1125,
+          "ci_low": 0.0497,
+          "ci_high": 0.1809
+        },
+        "M3": {
+          "mean_nb": 0.082,
+          "ci_low": 0.0243,
+          "ci_high": 0.1511
+        },
+        "M3_clean_ridge": {
+          "mean_nb": 0.0969,
+          "ci_low": 0.0386,
+          "ci_high": 0.1558
+        },
+        "M4_clean": {
+          "mean_nb": 0.1076,
+          "ci_low": 0.047,
+          "ci_high": 0.1738
+        },
+        "Treat_All": {
+          "mean_nb": -0.1252,
+          "ci_low": -0.2478,
+          "ci_high": -0.0024
+        }
+      },
+      "contrasts": {
+        "M2_minus_M0": {
+          "delta_nb": 0.0211,
+          "ci_low": -0.0089,
+          "ci_high": 0.0524,
+          "p_boot_two_sided": 0.158
+        },
+        "M2_minus_M1": {
+          "delta_nb": 0.0144,
+          "ci_low": -0.0068,
+          "ci_high": 0.0382,
+          "p_boot_two_sided": 0.214
+        },
+        "M1_minus_M0": {
+          "delta_nb": 0.0067,
+          "ci_low": -0.0277,
+          "ci_high": 0.042,
+          "p_boot_two_sided": 0.686
+        }
+      }
+    },
+    "Biopsy_Naive_Non_GTR": {
+      "n_12m": 88,
+      "deaths_12m": 51,
+      "models": {
+        "M0": {
+          "mean_nb": 0.2988,
+          "ci_low": 0.1679,
+          "ci_high": 0.4114
+        },
+        "M1": {
+          "mean_nb": 0.3301,
+          "ci_low": 0.2031,
+          "ci_high": 0.4478
+        },
+        "M2": {
+          "mean_nb": 0.3258,
+          "ci_low": 0.2215,
+          "ci_high": 0.4248
+        },
+        "M3": {
+          "mean_nb": 0.3229,
+          "ci_low": 0.2039,
+          "ci_high": 0.4313
+        },
+        "M3_clean_ridge": {
+          "mean_nb": 0.3245,
+          "ci_low": 0.1828,
+          "ci_high": 0.4493
+        },
+        "M4_clean": {
+          "mean_nb": 0.3048,
+          "ci_low": 0.1989,
+          "ci_high": 0.4045
+        },
+        "Treat_All": {
+          "mean_nb": 0.288,
+          "ci_low": 0.1143,
+          "ci_high": 0.442
+        }
+      },
+      "contrasts": {
+        "M2_minus_M0": {
+          "delta_nb": 0.027,
+          "ci_low": -0.0207,
+          "ci_high": 0.0736,
+          "p_boot_two_sided": 0.252
+        },
+        "M2_minus_M1": {
+          "delta_nb": -0.0043,
+          "ci_low": -0.0372,
+          "ci_high": 0.0293,
+          "p_boot_two_sided": 0.818
+        },
+        "M1_minus_M0": {
+          "delta_nb": 0.0313,
+          "ci_low": -0.0066,
+          "ci_high": 0.0711,
+          "p_boot_two_sided": 0.128
+        }
+      }
+    },
+    "All_UCSF": {
+      "n_12m": 283,
+      "deaths_12m": 113,
+      "models": {
+        "M0": {
+          "mean_nb": 0.1408,
+          "ci_low": 0.0841,
+          "ci_high": 0.1978
+        },
+        "M1": {
+          "mean_nb": 0.1502,
+          "ci_low": 0.0848,
+          "ci_high": 0.2138
+        },
+        "M2": {
+          "mean_nb": 0.1576,
+          "ci_low": 0.1045,
+          "ci_high": 0.2111
+        },
+        "M3": {
+          "mean_nb": 0.1413,
+          "ci_low": 0.0875,
+          "ci_high": 0.1989
+        },
+        "M3_clean_ridge": {
+          "mean_nb": 0.1437,
+          "ci_low": 0.0856,
+          "ci_high": 0.2008
+        },
+        "M4_clean": {
+          "mean_nb": 0.1483,
+          "ci_low": 0.0955,
+          "ci_high": 0.2013
+        },
+        "Treat_All": {
+          "mean_nb": -0.0172,
+          "ci_low": -0.119,
+          "ci_high": 0.0785
+        }
+      },
+      "contrasts": {
+        "M2_minus_M0": {
+          "delta_nb": 0.0168,
+          "ci_low": -0.007,
+          "ci_high": 0.0397,
+          "p_boot_two_sided": 0.16
+        },
+        "M2_minus_M1": {
+          "delta_nb": 0.0074,
+          "ci_low": -0.0088,
+          "ci_high": 0.0265,
+          "p_boot_two_sided": 0.414
+        },
+        "M1_minus_M0": {
+          "delta_nb": 0.0094,
+          "ci_low": -0.0143,
+          "ci_high": 0.0338,
+          "p_boot_two_sided": 0.446
+        }
+      }
+    }
+  },
+  "control1_patient_level_bootstrap": {
+    "n_boot": 500,
+    "n_upenn": 430,
+    "n_ucsf_biopsy_naive": 307,
+    "wall_clock_sec": 136.9,
+    "families": {
+      "1_raw_shell_dti_medians": {
+        "n_features": 8,
+        "ks_median": 0.296,
+        "wass_std_median": 0.6317,
+        "ks_patient_boot_ci_low": 0.2639,
+        "ks_patient_boot_ci_high": 0.358,
+        "wass_patient_boot_ci_low": 0.5259,
+        "wass_patient_boot_ci_high": 0.7513
+      },
+      "2_dti_ibsi_radiomics": {
+        "n_features": 9040,
+        "ks_median": 0.1942,
+        "wass_std_median": 0.2925,
+        "ks_patient_boot_ci_low": 0.1924,
+        "ks_patient_boot_ci_high": 0.2226,
+        "wass_patient_boot_ci_low": 0.2937,
+        "wass_patient_boot_ci_high": 0.331
+      },
+      "3_structural_mri_ibsi": {
+        "n_features": 9038,
+        "ks_median": 0.2665,
+        "wass_std_median": 0.4244,
+        "ks_patient_boot_ci_low": 0.2682,
+        "ks_patient_boot_ci_high": 0.2917,
+        "wass_patient_boot_ci_low": 0.4185,
+        "wass_patient_boot_ci_high": 0.4635
+      },
+      "4_radial_discordance": {
+        "n_features": 40,
+        "ks_median": 0.1443,
+        "wass_std_median": 0.2483,
+        "ks_patient_boot_ci_low": 0.1405,
+        "ks_patient_boot_ci_high": 0.1847,
+        "wass_patient_boot_ci_low": 0.2211,
+        "wass_patient_boot_ci_high": 0.3079
+      }
+    },
+    "contrasts": {
+      "4_radial_discordance_minus_1_raw_shell_dti_medians": {
+        "delta_ks_median": -0.1517,
+        "ks_ci_low": -0.1954,
+        "ks_ci_high": -0.0997,
+        "ks_patient_boot_p": 0.0,
+        "delta_wass_median": -0.3834,
+        "wass_ci_low": -0.5104,
+        "wass_ci_high": -0.2498,
+        "wass_patient_boot_p": 0.0
+      },
+      "4_radial_discordance_minus_2_dti_ibsi_radiomics": {
+        "delta_ks_median": -0.0499,
+        "ks_ci_low": -0.068,
+        "ks_ci_high": -0.0176,
+        "ks_patient_boot_p": 0.0,
+        "delta_wass_median": -0.0442,
+        "wass_ci_low": -0.0937,
+        "wass_ci_high": 0.0001,
+        "wass_patient_boot_p": 0.052
+      },
+      "4_radial_discordance_minus_3_structural_mri_ibsi": {
+        "delta_ks_median": -0.1222,
+        "ks_ci_low": -0.1423,
+        "ks_ci_high": -0.0943,
+        "ks_patient_boot_p": 0.0,
+        "delta_wass_median": -0.1761,
+        "wass_ci_low": -0.2286,
+        "wass_ci_high": -0.1329,
+        "wass_patient_boot_p": 0.0
+      },
+      "2_dti_ibsi_radiomics_minus_3_structural_mri_ibsi": {
+        "delta_ks_median": -0.0723,
+        "ks_ci_low": -0.0878,
+        "ks_ci_high": -0.0578,
+        "ks_patient_boot_p": 0.0,
+        "delta_wass_median": -0.1319,
+        "wass_ci_low": -0.152,
+        "wass_ci_high": -0.1069,
+        "wass_patient_boot_p": 0.0
+      }
+    }
+  }
+}

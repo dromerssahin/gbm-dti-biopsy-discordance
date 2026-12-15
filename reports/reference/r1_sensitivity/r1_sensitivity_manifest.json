@@ -1,0 +1,30 @@
+{
+  "release": "round1_revision_sensitivity",
+  "aggregate_only": true,
+  "artifacts": [
+    {
+      "file": "a1_biopsy_casemix_adjusted.json",
+      "bytes": 9021,
+      "sha256": "298cec36a6c9d2ddf9c30a6ccbecb99dbe97856c617662257f4c6e0c78f50b8b",
+      "produced_by": "scripts/r1_sensitivity_a1_a3.py"
+    },
+    {
+      "file": "a2_censoring_and_ipcw.json",
+      "bytes": 11502,
+      "sha256": "336eaf09f946e4280ce91c79bb285e19deb56ae51030816cf0772666d0693acd",
+      "produced_by": "scripts/r1_sensitivity_a1_a3.py"
+    },
+    {
+      "file": "a3_dca_ci_and_control1_boot.json",
+      "bytes": 8472,
+      "sha256": "9a5cd35c8fc1f02f1198e19f9522e397cefa68cfddfb25a492ef94dff9c058f7",
+      "produced_by": "scripts/r1_sensitivity_a1_a3.py"
+    },
+    {
+      "file": "a4_preop_no_eor_sensitivity.json",
+      "bytes": 22572,
+      "sha256": "47f989bffe1d683617336aa767b91e8f99c64019b289580d84015bf112647bee",
+      "produced_by": "scripts/r1_sensitivity_a4_preop.py"
+    }
+  ]
+}
